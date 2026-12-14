@@ -863,5 +863,9 @@
       ],
       "conclusion": "Cette étude démontre que, bien que le Complexe d'Aminoacides de RIMAN excelle en performance sensorielle et en adaptabilité microclimatique au Canada, son succès commercial est actuellement contraint par l'opacité réglementaire. Les scores élevés Top-2-Box pour la texture (93,0 %) confirment l'adéquation produit-marché, mais le faible NPS (-11,5) signale une déconnexion entre l'expérience utilisateur et la confiance dans les allégations scientifiques. Les interventions stratégiques doivent se concentrer sur une transparence radicale : publier des résultats de laboratoire indépendants et clarifier la structure INCI descendante pour répondre aux préoccupations spécifiques tant des professionnels B2B que des consommateurs C-End sensibles au prix. En tirant parti des endossements des dermatologues et en rendant les données de conformité de Santé Canada facilement accessibles, RIMAN peut convertir le sentiment neutre en plaidoyer loyal, assurant sa position dans le paysage compétitif de la dermo-cosmétique canadienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
